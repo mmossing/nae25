@@ -41,3 +41,9 @@ _config.yml / _toc.yml  # Jupyter Book config
 
 Strava OAuth token is read from `~/.strava_mcp_token.json` (shared with the Strava MCP server).
 `STRAVA_CLIENT_ID` and `STRAVA_CLIENT_SECRET` must be set in `.env`.
+
+## Media (planned)
+
+Narrative and photos aren't written yet — see the **Media Handling Plan** section in `CLAUDE.md`
+for the intended approach (auto-sort by capture time/GPS, then draft narrative from a
+photo-elicitation pass per block). Being prototyped first against the SAE24_book archive.

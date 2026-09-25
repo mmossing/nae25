@@ -61,6 +61,10 @@ Strava OAuth token is read from `~/.strava_mcp_token.json`. `STRAVA_CLIENT_ID` a
 
 `_static/custom.css` — makes Strava embed iframes responsive (overrides fixed widths set by embed.js).
 
+### Archive
+
+`archive/` — historical snapshots of project documents, named by date (e.g. `README_2025-11-29.md`).
+
 ## Build
 
 ```bash
@@ -84,10 +88,37 @@ jupyter-book build .
 python -m http.server 8765 --directory _build/html
 ```
 
+## Media Handling Plan
+
+Narrative and photos are the long-pole bottleneck across all three related book projects — this
+one, [tda19](https://github.com/mmossing/tda19) (2019 Africa tour, same pipeline structure), and
+`SAE24_book` (2024 South America tour, an earlier/simpler predecessor of this repo's structure).
+Intention, being prototyped first against SAE24's already-accessible photo archive:
+
+1. **Auto-sort by capture time/GPS.** Match each photo/video to a stage via its true capture
+   timestamp against `data/processed/stages.csv`, then file into `content/media/block_XXX/`.
+   Google Photos Takeout exports carry a `.json` sidecar per file with an authoritative
+   `photoTakenTime.timestamp` + `geoData` (lat/lon/altitude) — more reliable than raw EXIF, and
+   ideal for fully automatic matching when the source is Takeout.
+2. **Photo-elicitation narrative.** Rather than writing `## Notes` prose cold months or years
+   after the fact, step through each block's sorted photos chronologically in conversation — what
+   comes out of discussing each photo becomes the draft narrative, grounded in the real stage
+   stats (distance/elevation/depart-arrive) and route context already on hand. Photos are the
+   memory anchor, not just an illustration added after the fact.
+3. **Different media sources need different trust levels.** Own-device photos/videos and
+   tour-staff-produced media generally have real timestamps (Takeout JSON or EXIF). Media shared
+   via WhatsApp is timestamped by upload/processing time, not true capture time (e.g.
+   `processed_<datetime>_<hash>.mp4`), and needs a lower-confidence fallback — visual/manual
+   placement — rather than automatic date-matching.
+
+Photos for this trip (NAE25) aren't located on this machine yet; need to find the archive before
+doing anything further here. SAE24 is first, since its Google Takeout archive is already
+accessible at `/srv/storage/media/photos/travel/sae2024/unzipped_takeout/`.
+
 ## What's Planned / Not Yet Done
 
 - **Narrative** — each block page has an `## Notes` placeholder; ride stories not written yet
-- **Photos** — `content/media/` directory exists but is empty
-- **GitHub Pages** — held until photos and narrative are ready
+- **Photos** — see Media Handling Plan above; `content/media/` directory exists but is empty
+- **GitHub Pages** — live at https://mmossing.github.io/nae25/; will get a proper launch once photos and narrative are ready
 - **Strava embed formatting** — displays correctly but iframe sizing may need tweaking on different screen sizes; revisit after testing on other devices
 - **POI guides for stages 83–95** — the first three Mexico blocks (Puerto Vallarta → Mexico City) have no Route Notes appendix entries
