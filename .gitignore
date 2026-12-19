@@ -7,3 +7,6 @@ _build/
 
 # macOS
 .DS_Store
+
+# Generated Google Maps pages embed GOOGLE_MAPS_API_KEY in the HTML: never commit
+content/maps/*_map_google.html
