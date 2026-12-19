@@ -1,0 +1,83 @@
+# Jupyter Book Configuration
+# Learn more at https://jupyterbook.org/customize/config.html
+
+title: North America Epic 2025
+author: Your Name
+copyright: "2025"
+logo: assets/images/logo.png
+
+# Force re-execution of notebooks on each build
+execute:
+  execute_notebooks: auto
+  cache: ""
+  timeout: 120
+
+# Define the name of the latex output file for PDF builds
+latex:
+  latex_documents:
+    targetname: nae25.tex
+
+# Add a bibtex file so that we can create citations
+bibtex_bibfiles:
+  - references.bib
+
+# Information about where the book exists on the web
+repository:
+  url: https://github.com/mmossing/nae25
+  path_to_book: content
+  branch: main
+
+# Add GitHub buttons to your book
+html:
+  use_issues_button: true
+  use_repository_button: true
+  use_edit_page_button: true
+  home_page_in_navbar: true
+  baseurl: https://username.github.io/nae25/
+  favicon: assets/images/favicon.ico
+  google_analytics_id: ""
+  extra_navbar: Powered by <a href="https://jupyterbook.org">Jupyter Book</a>
+  extra_footer: |
+    <div>
+      Built with <a href="https://jupyterbook.org">Jupyter Book</a>
+    </div>
+
+# MyST Markdown Extensions
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - colon_fence
+    - deflist
+    - dollarmath
+    - html_admonition
+    - html_image
+    - linkify
+    - replacements
+    - smartquotes
+    - substitution
+    - tasklist
+  myst_url_schemes: [mailto, http, https]
+
+sphinx:
+  extra_extensions:
+    - sphinx_design
+    - sphinx_copybutton
+  config:
+    html_theme: sphinx_book_theme
+    html_theme_options:
+      repository_url: https://github.com/username/nae25
+      repository_branch: main
+      use_repository_button: true
+      use_issues_button: true
+      use_edit_page_button: true
+      path_to_docs: content
+      launch_buttons:
+        notebook_interface: jupyterlab
+        binderhub_url: ""
+      navigation_with_keys: true
+    html_show_copyright: true
+    language: en
+    pygments_style: sphinx
+    nb_execution_mode: cache
+    
+only_build_toc_files: true

@@ -1,0 +1,187 @@
+# Table of Contents
+format: jb-book
+root: content/index
+parts:
+  - caption: Introduction
+    chapters:
+      - file: content/introduction
+      - file: content/route-overview
+      - file: content/preparation
+
+  - caption: The Journey
+    chapters:
+      - file: content/sections/01-arctic-canada
+        sections:
+          - file: content/stages/stage-001
+          - file: content/stages/stage-002
+          - file: content/stages/stage-003
+          - file: content/stages/stage-004
+          - file: content/stages/stage-005
+          - file: content/stages/stage-006
+          - file: content/stages/stage-007
+          - file: content/stages/stage-008
+          - file: content/stages/stage-009
+      
+      - file: content/sections/02-yukon
+        sections:
+          - file: content/stages/stage-010
+          - file: content/stages/stage-011
+          - file: content/stages/stage-012
+          - file: content/stages/stage-013
+          - file: content/stages/stage-014
+      
+      - file: content/sections/03-british-columbia
+        sections:
+          - file: content/stages/stage-015
+          - file: content/stages/stage-016
+          - file: content/stages/stage-017
+          - file: content/stages/stage-018
+      
+      - file: content/sections/04-alberta
+        sections:
+          - file: content/stages/stage-019
+          - file: content/stages/stage-020
+          - file: content/stages/stage-021
+          - file: content/stages/stage-022
+      
+      - file: content/sections/05-northern-rockies
+        sections:
+          - file: content/stages/stage-023
+          - file: content/stages/stage-024
+          - file: content/stages/stage-025
+          - file: content/stages/stage-026
+          - file: content/stages/stage-027
+          - file: content/stages/stage-028
+          - file: content/stages/stage-029
+          - file: content/stages/stage-030
+          - file: content/stages/stage-031
+          - file: content/stages/stage-032
+          - file: content/stages/stage-033
+          - file: content/stages/stage-034
+      
+      - file: content/sections/06-montana-wyoming
+        sections:
+          - file: content/stages/stage-035
+          - file: content/stages/stage-036
+          - file: content/stages/stage-037
+          - file: content/stages/stage-038
+          - file: content/stages/stage-039
+          - file: content/stages/stage-040
+          - file: content/stages/stage-041
+          - file: content/stages/stage-042
+          - file: content/stages/stage-043
+          - file: content/stages/stage-044
+          - file: content/stages/stage-045
+          - file: content/stages/stage-046
+          - file: content/stages/stage-047
+          - file: content/stages/stage-048
+          - file: content/stages/stage-049
+          - file: content/stages/stage-050
+          - file: content/stages/stage-051
+      
+      - file: content/sections/07-utah-arizona
+        sections:
+          - file: content/stages/stage-052
+          - file: content/stages/stage-053
+          - file: content/stages/stage-054
+          - file: content/stages/stage-055
+          - file: content/stages/stage-056
+          - file: content/stages/stage-057
+          - file: content/stages/stage-058
+          - file: content/stages/stage-059
+          - file: content/stages/stage-060
+          - file: content/stages/stage-061
+          - file: content/stages/stage-062
+          - file: content/stages/stage-063
+          - file: content/stages/stage-064
+          - file: content/stages/stage-065
+          - file: content/stages/stage-066
+      
+      - file: content/sections/08-baja-california
+        sections:
+          - file: content/stages/stage-067
+          - file: content/stages/stage-068
+          - file: content/stages/stage-069
+          - file: content/stages/stage-070
+          - file: content/stages/stage-071
+          - file: content/stages/stage-072
+          - file: content/stages/stage-073
+          - file: content/stages/stage-074
+          - file: content/stages/stage-075
+          - file: content/stages/stage-076
+          - file: content/stages/stage-077
+          - file: content/stages/stage-078
+          - file: content/stages/stage-079
+          - file: content/stages/stage-080
+          - file: content/stages/stage-081
+          - file: content/stages/stage-082
+      
+      - file: content/sections/09-central-mexico
+        sections:
+          - file: content/stages/stage-083
+          - file: content/stages/stage-084
+          - file: content/stages/stage-085
+          - file: content/stages/stage-086
+          - file: content/stages/stage-087
+          - file: content/stages/stage-088
+          - file: content/stages/stage-089
+          - file: content/stages/stage-090
+          - file: content/stages/stage-091
+          - file: content/stages/stage-092
+          - file: content/stages/stage-093
+          - file: content/stages/stage-094
+          - file: content/stages/stage-095
+      
+      - file: content/sections/10-southern-mexico
+        sections:
+          - file: content/stages/stage-096
+          - file: content/stages/stage-097
+          - file: content/stages/stage-098
+          - file: content/stages/stage-099
+          - file: content/stages/stage-100
+          - file: content/stages/stage-101
+          - file: content/stages/stage-102
+          - file: content/stages/stage-103
+          - file: content/stages/stage-104
+          - file: content/stages/stage-105
+      
+      - file: content/sections/11-central-america
+        sections:
+          - file: content/stages/stage-106
+          - file: content/stages/stage-107
+          - file: content/stages/stage-108
+          - file: content/stages/stage-109
+          - file: content/stages/stage-110
+          - file: content/stages/stage-111
+          - file: content/stages/stage-112
+          - file: content/stages/stage-113
+          - file: content/stages/stage-114
+          - file: content/stages/stage-115
+          - file: content/stages/stage-116
+          - file: content/stages/stage-117
+          - file: content/stages/stage-118
+          - file: content/stages/stage-119
+          - file: content/stages/stage-120
+          - file: content/stages/stage-121
+          - file: content/stages/stage-122
+          - file: content/stages/stage-123
+          - file: content/stages/stage-124
+          - file: content/stages/stage-125
+          - file: content/stages/stage-126
+          - file: content/stages/stage-127
+          - file: content/stages/stage-128
+
+  - caption: Analysis & Maps
+    chapters:
+      - file: content/maps/overview-map
+      - file: content/maps/section-maps
+      - file: content/analysis/strava-rides
+      - file: content/analysis/statistics
+      - file: content/analysis/elevation-profile
+      - file: content/analysis/daily-performance
+
+  - caption: Reflections
+    chapters:
+      - file: content/reflections
+      - file: content/lessons-learned
+      - file: content/acknowledgments
