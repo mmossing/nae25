@@ -4,3 +4,6 @@ __pycache__/
 .ipynb_checkpoints/
 _build/
 .jupyter_cache/
+
+# macOS
+.DS_Store
